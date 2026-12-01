@@ -1,0 +1,15 @@
+# Scientific source register
+
+Accessed 1 December 2026. These sources support the listed theory and course-method claims. None supplies a calibration for the illustrative response model used by this app.
+
+| Source | Author / organisation | URL / identifier | Claim supported in this project |
+|---|---|---|---|
+| *Experiment 3: Let There Be Light — Photoconductive Properties of Semiconductors* | University of Illinois Urbana-Champaign, Department of Materials Science and Engineering | https://matse1.matse.illinois.edu/sc/c.html | A CdS photoresistor's resistance can be investigated against light intensity and distance; absorbed light energy can promote valence electrons to conduction states; photoresistor applications include light-sensitive controls. This supports concept-level explanations only, not numeric model parameters. |
+| *ELEC 243 Lab — Experiment 1.2, Part 2: CdS Photocell* | Rice University, Electrical and Computer Engineering | https://www.ece.rice.edu/~jdw/243_lab/exp1.2.html | A CdS photocell/photoresistor changes resistance with incident illumination; the lab procedure includes dark-resistance measurement. Does not provide a calibration for the component in this course. |
+| *Electronic and Optical Properties of Solids*, section 8.3, “Photoconductivity” | MIT OpenCourseWare, course 6.732 | https://www.mit.edu/course/6/6.732/www/6.732-pt2.pdf, pp. 103–105 (PDF page index varies by viewer) | General semiconductor photoconductivity: sufficiently energetic absorbed photons can create mobile electron and hole carriers; both can contribute to conductivity under applied voltage. This is a conceptual semiconductor source, not an LDR-specific device datasheet. |
+| *Light Sensors: Photoconductive Cells* (lecture, slides/pages 10–11) | Cornell University, Department of Physics | https://www.classe.cornell.edu/~ib38/teaching/p360/lectures/wk11/l33/transducers_lecture.pdf | LDR construction is illustrated with a serpentine photosensitive strip; the example illumination plot shows resistance decreasing as illumination increases. The illustrative course curve is not used as a calibration. |
+| SRMIST Physics Instructional Manual, Course Code 26PYB1001J, Experiment 5, printed pp. 35–39 (PDF pp. 37–40) | SRM Institute of Science and Technology | Supplied project reference; local source metadata to be completed with the manual’s published URL/edition if available | Assigned apparatus, 1 kΩ resistor, 0–10 V voltmeter, 0–10 mA ammeter, series circuit topology with the voltmeter across the LDR, experiment procedures, observation fields, Ohm’s law calculation, and the two required plots. |
+
+## Model provenance
+
+The app uses an explicit illustrative monotonic response and ideal series circuit. The manual and cited university labs establish qualitative behavior and procedures, but do not specify this app's dark resistance, bright resistance, intensity exponent, distance profile, or a lux conversion. Those are configurable demonstration assumptions in `src/ldr-engine.js`; they are not research-backed calibration values.
